@@ -1,1 +1,3 @@
 Resistor resistance: 33.1 meassured \pm 0.3 \Omega
+Sole induktans: 41.3 mH \pm 0.1 mH
+Kondensator capacitans: 47.2 nF \pm 0.1 F
