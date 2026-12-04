@@ -1,0 +1,1 @@
+Resistor resistance: 33.1 meassured \pm 0.3 \Omega
